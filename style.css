@@ -55,6 +55,29 @@ h1, h2 {
     background-color: #3700b3;
 }
 
+.cart {
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 5px;
+    background-color: #504d4d;
+}
+
+.cart button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #fff;
+    background-color: #c72d2d;
+    transition: background-color 0.3s;
+}
+.cart button:hover{
+    background-color: #9f2626;
+}
+
 #cart-items {
   margin-bottom: 20px;
 }
@@ -64,13 +87,13 @@ h1, h2 {
 }
 
 #checkout-btn {
-  background-color: #6200ea;
-  border: none;
-  padding: 10px;
-  color: white;
-  border-radius: 5px;
-  cursor: pointer;
-  transition: background-color 0.3s;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    background-color: #6200ea;
+    transition: background-color 0.3s;
 }
 
 #checkout-btn:hover {
